@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title desc">
+  <title id="title">A bright, freshly cleaned living room</title>
+  <desc id="desc">A peaceful, sunlit living room with a sofa, plants, and a tidy coffee table.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8eee2"/><stop offset="1" stop-color="#e9dfd0"/></linearGradient>
+    <linearGradient id="window" x2="0" y2="1"><stop stop-color="#d5e8e4"/><stop offset="1" stop-color="#f4ddb9"/></linearGradient>
+    <linearGradient id="sofa" x2="0" y2="1"><stop stop-color="#769285"/><stop offset="1" stop-color="#526f61"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#c7a98c"/><stop offset="1" stop-color="#b79475"/></linearGradient>
+  </defs>
+  <rect width="900" height="680" fill="url(#wall)"/>
+  <path d="M0 510h900v170H0z" fill="url(#floor)"/>
+  <path d="m0 510 900-34v34z" fill="#ded1bf"/>
+  <rect x="560" y="66" width="265" height="300" rx="5" fill="#fffaf0" opacity=".7"/>
+  <rect x="573" y="79" width="239" height="276" rx="2" fill="url(#window)"/>
+  <path d="M692 79v276M573 214h239" stroke="#f9f5eb" stroke-width="10"/>
+  <path d="M574 345c47-74 74-91 122-93 48 0 76 20 116 93v10H574z" fill="#9cb6a3" opacity=".45"/>
+  <path d="M586 343c39-72 57-81 96-79 38 2 58 18 92 79" fill="none" stroke="#f5faf1" stroke-width="7" opacity=".55"/>
+  <rect x="68" y="99" width="326" height="236" rx="4" fill="#f7f0e5"/>
+  <rect x="82" y="113" width="298" height="208" fill="#c5d7cf"/>
+  <path d="M82 255c62-48 116-58 174-31 44 20 75 18 124-25v122H82z" fill="#8aa591"/>
+  <path d="M82 273c62-32 123-27 182-2s80 22 116 0v50H82z" fill="#d6e3d5"/>
+  <path d="M232 113v208M82 219h298" stroke="#f8f3e8" stroke-width="10"/>
+  <rect x="52" y="329" width="358" height="14" rx="4" fill="#b28e6d"/>
+  <path d="M463 429c0-25 20-45 45-45h297c25 0 45 20 45 45v92H463z" fill="url(#sofa)"/>
+  <rect x="436" y="362" width="427" height="108" rx="32" fill="#839c8c"/>
+  <rect x="454" y="387" width="390" height="122" rx="22" fill="url(#sofa)"/>
+  <path d="M470 469v68h-29v-56M826 469v68h29v-56" fill="#496557"/>
+  <rect x="487" y="391" width="112" height="86" rx="15" fill="#d7ad83"/>
+  <path d="m506 407 74 56M580 408l-73 56" stroke="#c19470" stroke-width="3" opacity=".65"/>
+  <rect x="708" y="398" width="105" height="77" rx="14" fill="#e6d9c2"/>
+  <path d="M730 417h62m-62 14h46m-46 14h54" stroke="#c8bba5" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="651" cy="556" rx="277" ry="49" fill="#e3d6c0"/>
+  <ellipse cx="651" cy="555" rx="224" ry="34" fill="#f2e8d8" opacity=".82"/>
+  <path d="M537 497h231l-19 100H553z" fill="#ae8662"/>
+  <path d="M524 491h250v19H524z" fill="#c29c78"/>
+  <rect x="569" y="453" width="72" height="39" rx="9" fill="#f8f1e5"/>
+  <path d="M587 453c3-21 32-27 39 0" fill="none" stroke="#9aaf9b" stroke-width="6"/>
+  <rect x="647" y="462" width="45" height="29" rx="5" fill="#c98660"/>
+  <path d="M98 431h118v100H98z" fill="#d6c0a1"/>
+  <path d="M111 420h91v18h-91z" fill="#c3a986"/>
+  <path d="M154 421c-20-25-36-56-23-80 21 10 36 36 28 63 2-44 19-73 48-81 5 30-6 58-37 80 26-11 49-10 67 6-16 22-41 29-73 16z" fill="#678a70"/>
+  <rect x="146" y="527" width="21" height="48" rx="4" fill="#b06f55"/>
+  <path d="M144 524h25l-4 10h-18z" fill="#c18867"/>
+  <path d="m117 263 15-20 15 20-15 20z" fill="#e8c985" opacity=".85"/>
+  <circle cx="347" cy="393" r="4" fill="#f0c76f"/><circle cx="368" cy="405" r="3" fill="#f0c76f"/>
+  <path d="m338 395 8-8 8 8-8 8z" fill="#f3d68c"/>
+</svg>
