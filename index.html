@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f9f6">
+    <meta name="description" content="Find a trusted independent cleaner near you. Compare services, prices, and reviews on MopMatch.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>MopMatch — A cleaner home, a better match</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14ZM5 2l.8 1.7L7.5 4.5l-1.7.8L5 7l-.8-1.7L2.5 4.5l1.7-.8L5 2Z"/></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.5l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9L12 3Z"/></symbol>
+      <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.1-8.8 10.3-8.8 10.3S3.2 13.8 3.2 8.7a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z"/></symbol>
+      <symbol id="icon-building" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1m4 0h1M9 11h1m4 0h1M9 15h1m4 0h1M10 21v-3h4v3"/></symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 4c-9 0-15 4-15 11a5 5 0 0 0 5 5c7 0 11-6 10-16Z"/><path d="M4 21c3-5 7-8 12-11"/></symbol>
+      <symbol id="icon-squares" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+      <symbol id="icon-wallet" viewBox="0 0 24 24"><path d="M4 5h15a2 2 0 0 1 2 2v12H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h13"/><path d="M21 11h-5a2 2 0 0 0 0 4h5"/><path d="M16 13h.01"/></symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6m3-3h-6"/></symbol>
+    </svg>
+
+    <div class="announcement"><span class="announcement-sparkle">✳</span> Your next clean starts with a good match <a href="#how-it-works">See how it works <span>→</span></a></div>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="MopMatchers home" data-action="home">
+        <span class="brand-mark"><svg><use href="#icon-sparkle"></use></svg></span>
+        <span>mop<span>matchers</span></span>
+      </a>
+      <button class="mobile-menu-button" aria-label="Open navigation" data-action="toggle-menu"><svg><use href="#icon-menu"></use></svg></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#find-a-cleaner" data-action="home">Find a cleaner</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+        <button class="nav-link" data-action="open-portal">For cleaners</button>
+        <button class="nav-link" data-action="open-portal">MopMatcherz <span class="portal-indicator"></span></button>
+      </nav>
+      <div class="header-actions">
+        <button class="sign-in-link" data-action="open-signin">Sign in</button>
+        <button class="button button-dark button-small" data-action="join-cleaner">Join as a cleaner <svg><use href="#icon-arrow"></use></svg></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="find-a-cleaner">
+        <div class="hero-main">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR SPACE, YOUR WAY</div>
+            <h1>A cleaner home.<br><span>A better match.</span></h1>
+            <p class="hero-description">Meet the independent cleaners who care about the little things. Find your person, right around the corner.</p>
+            <form class="search-panel" id="search-form">
+              <label class="search-field service-field">
+                <span class="field-icon"><svg><use href="#icon-sparkle"></use></svg></span>
+                <span class="search-input-wrap"><span>What needs cleaning?</span>
+                  <select id="service-search" aria-label="Choose a cleaning service">
+                    <option value="all">Any service</option>
+                    <option value="home">Home cleaning</option>
+                    <option value="deep">Deep cleaning</option>
+                    <option value="move">Move-in / move-out</option>
+                    <option value="office">Office cleaning</option>
+                  </select>
+                </span>
+              </label>
+              <span class="search-divider"></span>
+              <label class="search-field location-field">
+                <span class="field-icon"><svg><use href="#icon-pin"></use></svg></span>
+                <span class="search-input-wrap"><span>Your location</span>
+                  <input id="location-search" type="text" placeholder="City or ZIP code" autocomplete="postal-code">
+                </span>
+              </label>
+              <button class="search-submit" type="submit" aria-label="Search cleaners"><svg><use href="#icon-search"></use></svg><span>Find my cleaner</span></button>
+            </form>
+            <div class="hero-note"><span class="avatar-stack"><span class="stack-avatar avatar-peach">M</span><span class="stack-avatar avatar-blue">J</span><span class="stack-avatar avatar-olive">P</span></span><span><strong>Good people. Great clean.</strong> The neighborhood says so.</span></div>
+          </div>
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="assets/home-scene.svg" alt="A bright, freshly cleaned living room">
+            <div class="hero-floating-card"><div class="floating-check"><svg><use href="#icon-check"></use></svg></div><div><strong>Feel good about your clean</strong><span>Find your neighborhood favorite</span></div><span class="floating-arrow">↗</span></div>
+            <div class="hero-image-tag"><svg><use href="#icon-sparkle"></use></svg> Made for your kind of clean</div>
+          </div>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item"><span class="trust-icon"><svg><use href="#icon-shield"></use></svg></span><span>Independent, local cleaners</span></div>
+          <span class="trust-separator"></span>
+          <div class="trust-item"><span class="trust-icon trust-icon-green"><svg><use href="#icon-check"></use></svg></span><span>Clear prices, no surprises</span></div>
+          <span class="trust-separator"></span>
+          <div class="trust-item"><span class="trust-icon trust-icon-yellow"><svg><use href="#icon-star"></use></svg></span><span>Real reviews from real people</span></div>
+        </div>
+      </section>
+
+      <section class="providers-section page-section" id="cleaners">
+        <div class="section-heading">
+          <div><div class="eyebrow section-eyebrow"><span class="eyebrow-dot"></span> GOOD HANDS, CLOSE BY</div><h2>Meet your next <span>favorite cleaner.</span></h2><p class="section-subtitle">Thoughtful people. Their own prices. A little more shine in your day.</p></div>
+          <button class="text-link desktop-link" data-action="show-all">Explore all cleaners <svg><use href="#icon-arrow"></use></svg></button>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter cleaners by service">
+          <button class="filter-chip selected" data-filter="all">All cleaners <span class="filter-count">6</span></button>
+          <button class="filter-chip" data-filter="home"><svg><use href="#icon-home"></use></svg> Home</button>
+          <button class="filter-chip" data-filter="deep"><svg><use href="#icon-sparkle"></use></svg> Deep clean</button>
+          <button class="filter-chip" data-filter="move"><svg><use href="#icon-building"></use></svg> Move-in / out</button>
+          <button class="filter-chip" data-filter="office"><svg><use href="#icon-building"></use></svg> Office</button>
+          <button class="sort-button" data-action="sort"><svg><use href="#icon-squares"></use></svg><span>Top rated</span><span class="sort-chevron">⌄</span></button>
+        </div>
+        <div class="location-message" id="location-message" aria-live="polite"></div>
+        <div class="cleaner-grid" id="cleaner-grid"></div>
+        <div class="empty-state hidden" id="empty-state"><div class="empty-icon"><svg><use href="#icon-search"></use></svg></div><h3>No cleaners found just yet</h3><p>Try another service or browse all of our independent cleaners.</p><button class="button button-outline" data-action="clear-filters">Show all cleaners</button></div>
+        <div class="mobile-explore"><button class="text-link" data-action="show-all">Explore all cleaners <svg><use href="#icon-arrow"></use></svg></button></div>
+      </section>
+
+      <section class="how-section page-section" id="how-it-works">
+        <div class="how-intro"><div class="eyebrow"><span class="eyebrow-dot"></span> LESS SEARCHING, MORE SETTLING IN</div><h2>Finding your cleaner<br>should feel <span>this easy.</span></h2><p>Good help, no guesswork. Meet your match in three little steps.</p><button class="button button-dark" data-action="scroll-cleaners">Find your cleaner <svg><use href="#icon-arrow"></use></svg></button></div>
+        <div class="steps">
+          <article class="step-card"><span class="step-number">01</span><div class="step-icon step-icon-peach"><svg><use href="#icon-search"></use></svg></div><h3>Find your fit</h3><p>Search your area and explore independent cleaners who offer just what you need.</p><span class="step-doodle">✳</span></article>
+          <article class="step-card"><span class="step-number">02</span><div class="step-icon step-icon-green"><svg><use href="#icon-users"></use></svg></div><h3>Get to know them</h3><p>Compare services, upfront prices, availability and reviews from your neighbors.</p><span class="step-doodle">✳</span></article>
+          <article class="step-card"><span class="step-number">03</span><div class="step-icon step-icon-yellow"><svg><use href="#icon-calendar"></use></svg></div><h3>Book a little better</h3><p>Choose your clean and any extras. Send a request, then let the good feeling begin.</p></article>
+        </div>
+      </section>
+
+      <section class="provider-cta">
+        <div class="cta-decoration cta-decoration-one"></div><div class="cta-decoration cta-decoration-two"></div>
+        <div class="cta-copy"><span class="cta-pill"><svg><use href="#icon-sparkle"></use></svg> FOR INDEPENDENT CLEANERS</span><h2>Your business.<br><span>Your way to shine.</span></h2><p>Set your own prices, choose your schedule, and meet customers who appreciate your work. No membership fees. Ever.</p><div class="cta-benefits"><span><svg><use href="#icon-check"></use></svg> Free to join</span><span><svg><use href="#icon-check"></use></svg> You set your prices</span><span><svg><use href="#icon-check"></use></svg> Keep 85% when a job is complete</span></div><button class="button button-light" data-action="join-cleaner">Join MopMatcher for free <svg><use href="#icon-arrow"></use></svg></button><span class="cta-footnote">No monthly fees. No pay-per-lead. Just good work.</span></div>
+        <div class="cta-art"><div class="cta-photo"><img src="assets/cleaner-scene.svg" alt="Cleaner thoughtfully refreshing a bright home"></div><div class="cta-sticker"><span>✳</span> Your business<br>looks good here</div><div class="cta-mini-card"><span class="mini-avatar">J</span><div><strong>Your schedule, your call</strong><span>Show up on your terms</span></div><svg><use href="#icon-check"></use></svg></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main"><div class="footer-brand-col"><a class="brand brand-footer" href="#" data-action="home"><span class="brand-mark"><svg><use href="#icon-sparkle"></use></svg></span><span>mop<span>match</span></span></a><p>A little more shine.<br>A much better match.</p></div><div class="footer-column"><strong>For customers</strong><a href="#cleaners" data-action="scroll-cleaners">Find a cleaner</a><a href="#how-it-works">How it works</a><button data-action="open-signin">My account</button></div><div class="footer-column"><strong>For cleaners</strong><button data-action="join-cleaner">Join MopMatcher</button><button data-action="open-portal">Provider portal</button><a href="#how-it-works">How MopMatch works</a></div><div class="footer-note"><span class="footer-note-mark">✳</span><p>Built for the people who make a place feel like home.</p></div></div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> Mopmatcher. Made for a brighter kind of clean.</span><span class="footer-commission">Independent cleaners keep 85% of every completed booking.</span></div>
+    </footer>
+
+    <div class="modal-backdrop hidden" id="modal-backdrop" data-action="backdrop-close"></div>
+    <section class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

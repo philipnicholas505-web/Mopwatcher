@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="title desc">
+  <title id="title">A cleaner refreshing a bright home</title>
+  <desc id="desc">A friendly independent cleaner tidies a sunlit kitchen.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#f8eee0"/><stop offset="1" stop-color="#dfe8dc"/></linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#7e9a86"/><stop offset="1" stop-color="#54725f"/></linearGradient>
+  </defs>
+  <rect width="720" height="500" fill="url(#room)"/>
+  <rect x="38" y="44" width="197" height="208" rx="5" fill="#f9f5e9"/>
+  <rect x="51" y="57" width="171" height="181" fill="#cee0d9"/>
+  <path d="M51 187c54-44 114-32 171-2v53H51z" fill="#97ae92"/>
+  <path d="M136 57v181M51 143h171" stroke="#f9f5e9" stroke-width="8"/>
+  <path d="M0 339h720v161H0z" fill="#c5a987"/>
+  <rect x="0" y="264" width="720" height="29" fill="#f7f1e7"/>
+  <rect x="0" y="293" width="720" height="12" fill="#d0b394"/>
+  <rect x="351" y="105" width="244" height="154" rx="7" fill="#e4ece1"/>
+  <rect x="366" y="119" width="214" height="111" fill="#cad9cb"/>
+  <path d="M474 119v111M366 174h214" stroke="#f5f4e9" stroke-width="7"/>
+  <rect x="0" y="304" width="720" height="16" fill="#f5eee1"/>
+  <rect x="491" y="319" width="229" height="24" fill="#a98968"/>
+  <rect x="509" y="343" width="12" height="103" fill="#927455"/>
+  <rect x="695" y="343" width="12" height="103" fill="#927455"/>
+  <path d="M84 349c0-26 19-47 43-47h97c24 0 43 21 43 47v92H84z" fill="#e3bf94"/>
+  <path d="M112 349c0-40 23-71 56-71 33 0 57 31 57 71v4H112z" fill="#4e3933"/>
+  <ellipse cx="169" cy="331" rx="42" ry="48" fill="#ba795d"/>
+  <path d="M127 327c0-42 19-68 47-68 27 0 45 22 43 60-12-12-23-23-28-44-12 20-34 34-62 38z" fill="#40332e"/>
+  <path d="M148 334h5m31 0h5" stroke="#302d2a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M158 354c8 8 16 8 24 0" fill="none" stroke="#814b3e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M119 391c20-23 80-24 103 0l13 83H109z" fill="url(#shirt)"/>
+  <path d="M131 389c-20-14-37-8-44 13l-35 62 21 11 58-58M212 392c21-12 37-4 40 17l13 58-22 6-28-43" fill="#ba795d" stroke="#ba795d" stroke-width="14" stroke-linecap="round"/>
+  <path d="M43 465h29l-5 12H39z" fill="#f5f0e8"/>
+  <path d="M255 461h29l5 12h-38z" fill="#f5f0e8"/>
+  <path d="m309 244 11-15 11 15-11 15z" fill="#e6c978"/>
+  <circle cx="298" cy="217" r="4" fill="#f2d580"/><circle cx="337" cy="225" r="3" fill="#f2d580"/>
+  <rect x="567" y="346" width="38" height="31" rx="6" fill="#eff4df"/>
+  <path d="M576 346v-9c0-10 19-10 19 0v9" fill="none" stroke="#728b69" stroke-width="4"/>
+</svg>
