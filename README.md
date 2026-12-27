@@ -1,2 +1,0 @@
-# Mopmatcher
-Providers interface
